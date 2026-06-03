@@ -20,10 +20,17 @@ https://your-link-here
 tmsph_newsroom/
 │
 ├── index.html
+
 ├── style.css
+
 ├── script.js
+
 ├── /images
+
 ├── /article
+
 ├── /data
+
 ├── /font
+
 └── README.md
